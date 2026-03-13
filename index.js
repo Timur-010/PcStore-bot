@@ -7,25 +7,25 @@ const bot = new Telegraf(process.env.BOT_TOKEN);
 // Данные товаров (в реальном проекте лучше использовать базу данных)
 const products = {
   pc: [
-    { id: 1, name: 'Игровой ПК Intel i5', description: 'Мощный игровой компьютер с Intel i5, 16GB RAM, GTX 1660.', price: 150000 },
-    { id: 2, name: 'Офисный ПК AMD Ryzen 3', description: 'Компактный офисный ПК для работы.', price: 80000 },
-    { id: 7, name: 'Геймерский ПК Intel i7', description: 'Высокопроизводительный ПК для игр и работы.', price: 200000 }
+    { id: 1, name: 'Игровой ПК Intel i5', description: 'Мощный игровой компьютер с Intel i5, 16GB RAM, GTX 1660.', price: 10 000 000 },
+    { id: 2, name: 'Офисный ПК AMD Ryzen 3', description: 'Компактный офисный ПК для работы.', price: 7 500 000 },
+    { id: 7, name: 'Геймерский ПК Intel i7', description: 'Высокопроизводительный ПК для игр и работы.', price: 18 000 000 }
   ],
   monitors: [
-    { id: 3, name: 'Монитор 24" Full HD', description: 'Качественный монитор с разрешением 1920x1080.', price: 25000 },
-    { id: 8, name: 'Монитор 27" 4K', description: 'Высококачественный 4K монитор.', price: 50000 }
+    { id: 3, name: 'Монитор 24" Full HD', description: 'Качественный монитор с разрешением 1920x1080.', price: 1 700 000 },
+    { id: 8, name: 'Монитор 27" 4K', description: 'Высококачественный 4K монитор.', price: 3 200 000 }
   ],
   keyboards: [
-    { id: 4, name: 'Механическая клавиатура', description: 'RGB подсветка, механические переключатели.', price: 5000 },
-    { id: 9, name: 'Беспроводная клавиатура', description: 'Компактная беспроводная клавиатура.', price: 3000 }
+    { id: 4, name: 'Механическая клавиатура', description: 'RGB подсветка, механические переключатели.', price: 1 500 000 },
+    { id: 9, name: 'Беспроводная клавиатура', description: 'Компактная беспроводная клавиатура.', price: 1 000 000 }
   ],
   mice: [
-    { id: 5, name: 'Игровая мышь', description: 'Высокоточная оптическая мышь с 1000 DPI.', price: 2000 },
-    { id: 10, name: 'Беспроводная мышь', description: 'Эргономичная беспроводная мышь.', price: 1500 }
+    { id: 5, name: 'Игровая мышь', description: 'Высокоточная оптическая мышь с 1000 DPI.', price:  1 100 000 },
+    { id: 10, name: 'Беспроводная мышь', description: 'Эргономичная беспроводная мышь.', price: 850 000}
   ],
   headphones: [
-    { id: 6, name: 'Наушники с микрофоном', description: 'Беспроводные наушники с активным шумоподавлением.', price: 8000 },
-    { id: 11, name: 'Игровые наушники', description: 'Наушники с 7.1 surround sound.', price: 10000 }
+    { id: 6, name: 'Наушники с микрофоном', description: 'Беспроводные наушники с активным шумоподавлением.', price: 1 600 000 },
+    { id: 11, name: 'Игровые наушники', description: 'Наушники с 7.1 surround sound.', price: 2 300 000 }
   ]
 };
 
